@@ -40,6 +40,16 @@ if st.button("Predict Churn"):
                               "InternetService": internet_service,
                               "paymentmethod": payment_method
                               }]) 
+    customer['gender'] = 0
+    customer['phoneService'] = 0
+    customer['onlineBackup'] = 0
+    customer['StreamingMovies'] = 0
+    customer['DeviceProtection'] = 0
+    customer['PapperlessBilling'] = 0
+    customer['PaymentMethod'] = 0
+    customer['Partner'] = 0
+    customer['StreamingTV'] = 0
+    customer['SenoirCitizen'] = 0
     Prediction = model.predict(customer)
     if Prediction[0]==1:
         st.error("⚠️ This customer is likely to churn.")
