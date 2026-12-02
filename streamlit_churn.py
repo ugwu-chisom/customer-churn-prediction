@@ -22,7 +22,7 @@ tenure = st.number_input("Tenure (Months)",
                          max_value=100,
                          value=12)
                          
-monthly_charges= st.number_input("monthly_charges", max_value=0.0, value=70.0)
+monthly_charges= st.number_input("monthly_charges", min_value=0.0, max_value=1000.0, value=70.0)
 total_charges = st.number_input("Total_Charges", min_value=0.0, value=840.0)
 contract=st.selectbox("Contract_Type", ["Month-to-month", "one year", "two year"])
 internet_service = st.selectbox("Internet Service", ["DLS", "Fiber optics", "No"])
