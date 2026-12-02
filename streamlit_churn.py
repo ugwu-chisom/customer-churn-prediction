@@ -4,8 +4,7 @@ import pickle
 import os
 
 # Page configuration
-st.set_page_config(
-    page_title="Customer Churn Prediction",
+st.set_page_config( page_title="Customer Churn Prediction",
     page_icon="📊",
     layout="wide"
 )
