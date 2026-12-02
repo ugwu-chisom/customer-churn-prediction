@@ -86,6 +86,7 @@ device_protection = st.selectbox(
 paperless_billing = st.selectbox(
     "Paperless Billing", ["Yes", "No"]
 )
+gender = st.selectbox("Gender", ["Male", "Female"])
 if st.button("Predict Churn"):
     customer = pd.DataFrame([{
         "gender": gender,
